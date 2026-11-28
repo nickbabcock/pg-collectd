@@ -1,3 +1,13 @@
+# 0.3.1 - 2026-11-28
+
+A maintenance release that updates collectd-plugin to fix crashes and a memory leak.
+
+- Update collectd-plugin from 0.16.1 to 0.17.0
+- Fix: collectd could crash at shutdown when it unloaded pg-collectd
+- Fix: memory leak when `StoreRates` is enabled
+- Fix: collectd could crash when pg-collectd logged a message that contains `%`
+- Unexpected data from collectd, such as an out of range timestamp, no longer causes a panic
+
 # 0.3.0 - 2026-11-12
 
 A maintenance release that updates internal dependencies. It also puts the `type` and `type_instance` values into the correct columns.
