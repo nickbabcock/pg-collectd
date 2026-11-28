@@ -164,9 +164,9 @@ checksum = "0c9ea0ac24bc397ab3c98583a3c9ba74fa56b09a4449bbe172b9b1ddb016027a"
 
 [[package]]
 name = "collectd-plugin"
-version = "0.16.1"
+version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7456add008b5feb1dd90720556958aa8dd4076b046c6619c2ad771fbfa3d1075"
+checksum = "55891e445693aad9202290249b7053759911c122e04314ca92d4e0422a455660"
 dependencies = [
  "bindgen",
  "bitflags",
