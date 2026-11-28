@@ -20,7 +20,7 @@ depends = "$auto, collectd (>= 5.7.0), collectd (<< 5.13)"
 [dependencies]
 parking_lot = "0.12"
 csv = "1"
-collectd-plugin = "0.16.1"
+collectd-plugin = "0.17.0"
 
 [dependencies.serde]
 version = "1"
